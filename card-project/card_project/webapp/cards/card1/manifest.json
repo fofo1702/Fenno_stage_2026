@@ -1,0 +1,19 @@
+{
+  "sap.app": {
+    "id": "cardproject.cards.first"
+  },
+  "sap.card": {
+    "type": "List",
+    "header": {
+      "title": "My Card",
+      "subTitle": "Demo Items"
+    },
+    "content": {
+      "type": "List",
+      "items": [
+        { "title": "Item 1" },
+        { "title": "Item 2" }
+      ]
+    }
+  }
+}

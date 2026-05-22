@@ -1,0 +1,9 @@
+applications:
+  - name: ui-cards-app
+    path: .
+    memory: 256M
+    disk_quota: 512M
+    buildpacks:
+      - staticfile_buildpack
+    routes:
+      - route: ui-cards-app.cfapps.<region>.hana.ondemand.com

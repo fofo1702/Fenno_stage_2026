@@ -1,0 +1,13 @@
+<mvc:View controllerName="cardproject.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:integ="sap.ui.integration.widgets">
+    
+    <Page id="page" title="{i18n>title}">
+        <!-- Card widget -->
+        <integ:Card id="card"
+            manifest="./cards/first.json"
+            width="400px"
+        />
+    </Page>
+</mvc:View>

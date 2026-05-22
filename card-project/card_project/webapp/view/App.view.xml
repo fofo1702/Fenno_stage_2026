@@ -1,0 +1,31 @@
+<mvc:View
+  controllerName="cardproject.controller.App"
+  displayBlock="true"
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:integ="sap.ui.integration.widgets">
+
+  <App id="app">
+    <Page id="homePage" title="Home Page">
+<VBox id="cardContainer" class="sapUiSmallMargin">
+
+    <HBox id="firstRow" justifyContent="SpaceAround">
+        <items>
+            <integ:Card id="card1" manifest="../cards/card1/manifest.json" width="300px"/>
+            <integ:Card id="card2" manifest="../cards/card2/manifest.json" width="300px"/>
+            <integ:Card id="card3" manifest="../cards/card3/manifest.json" width="300px"/>
+        </items>
+    </HBox>
+
+    <HBox id="secondRow" justifyContent="SpaceAround">
+        <items>
+            <integ:Card id="card4" manifest="../cards/card4/manifest.json" width="300px"/>
+            <integ:Card id="card5" manifest="../cards/card5/manifest.json" width="300px"/>
+            <integ:Card id="card6" manifest="../cards/card6/manifest.json" width="300px"/>
+        </items>
+    </HBox>
+
+</VBox>
+    </Page>
+  </App>
+</mvc:View>

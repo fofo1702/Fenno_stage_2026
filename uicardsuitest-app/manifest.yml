@@ -1,0 +1,8 @@
+---
+applications:
+  - name: uicardsuitest
+    path: dist
+    buildpacks:
+      - staticfile_buildpack
+    memory: 128M
+    random-route: true
